@@ -158,3 +158,9 @@ a.tool-card:hover{border-color:var(--accent);transform:translateY(-2px);transiti
 .chart-val{white-space:nowrap;font-variant-numeric:tabular-nums}
 .articles .tool-card h3{font-size:16px}
 @media (max-width:600px){.chart-row{grid-template-columns:8.5em 1fr auto;font-size:12px}}
+.flow{list-style:none;padding:0;margin:14px 0;display:flex;flex-direction:column;gap:0}
+.flow li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;position:relative;margin-bottom:14px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:26px;bottom:-15px;width:2px;height:14px;background:var(--accent)}
+.flow .num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px}
+.flow strong{display:block;font-size:15px}
+.flow p{margin:2px 0 0;font-size:14px;color:var(--muted)}
