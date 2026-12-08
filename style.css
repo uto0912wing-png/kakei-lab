@@ -137,3 +137,11 @@ a.tool-card:hover{border-color:var(--accent);transform:translateY(-2px);transiti
 .ad-pixel{position:absolute;width:1px;height:1px;opacity:0}
 .ad-empty{border:2px dashed #e8734a;background:#fff8f3}
 .ad-empty p{color:#c0552f;font-size:13px;margin:0}
+/* 解説記事 */
+.article{line-height:1.85}
+.article h2{margin-top:32px}
+.article th.num,.article td.num{text-align:right;white-space:nowrap}
+.article .box.point ul{margin:6px 0;padding-left:20px}
+.article .note a{white-space:nowrap}
+.related{margin:20px 0}
+@media (max-width:600px){.article table{display:block;overflow-x:auto;font-size:13px}}
