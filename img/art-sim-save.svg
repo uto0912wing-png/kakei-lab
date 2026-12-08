@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="スマホ代が安くなってお金がたまるイラスト">
+  <rect width="320" height="180" fill="#eef4ff"/>
+  <!-- スマホ -->
+  <rect x="58" y="22" width="78" height="140" rx="14" fill="#2b3442"/>
+  <rect x="64" y="34" width="66" height="112" rx="6" fill="#fff"/>
+  <rect x="86" y="26" width="22" height="4" rx="2" fill="#5b6576"/>
+  <path d="M76 120 L76 92 M88 120 L88 80 M100 120 L100 66 M112 120 L112 54" stroke="#4a90e2" stroke-width="8" stroke-linecap="round"/>
+  <text x="97" y="140" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="700" fill="#5b6576">GB</text>
+  <!-- 矢印と貯金箱 -->
+  <path d="M152 92 L196 92" stroke="#0b8a6a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M188 80 L202 92 L188 104" fill="none" stroke="#0b8a6a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="256" cy="112" rx="44" ry="34" fill="#ff9db0"/>
+  <circle cx="290" cy="104" r="10" fill="#ff9db0"/><circle cx="293" cy="104" r="2.5" fill="#c2566c"/>
+  <circle cx="272" cy="98" r="3" fill="#1d2430"/>
+  <rect x="238" y="78" width="24" height="5" rx="2.5" fill="#c2566c"/>
+  <rect x="226" y="140" width="10" height="14" rx="3" fill="#ff9db0"/><rect x="270" y="140" width="10" height="14" rx="3" fill="#ff9db0"/>
+  <circle cx="250" cy="52" r="15" fill="#ffd76a"/><text x="250" y="58" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" font-weight="800" fill="#b97f00">¥</text>
+  <circle cx="276" cy="36" r="11" fill="#ffe7a3"/>
+</svg>

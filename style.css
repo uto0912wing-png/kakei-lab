@@ -145,3 +145,16 @@ a.tool-card:hover{border-color:var(--accent);transform:translateY(-2px);transiti
 .article .note a{white-space:nowrap}
 .related{margin:20px 0}
 @media (max-width:600px){.article table{display:block;overflow-x:auto;font-size:13px}}
+/* 記事の画像とグラフ */
+.article-img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:4px 0 14px;display:block}
+.chart{margin:12px 0 16px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.chart figcaption{font-weight:700;font-size:14px;margin-bottom:8px}
+.chart-row{display:grid;grid-template-columns:11em 1fr auto;gap:8px;align-items:center;margin:6px 0;font-size:13px}
+.chart-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chart-bar{background:#eef1f5;border-radius:6px;height:14px;overflow:hidden}
+.chart-bar i{display:block;height:100%;background:#9fb4cc;border-radius:6px}
+.chart-row.best .chart-bar i{background:var(--accent)}
+.chart-row.best .chart-val{color:var(--accent);font-weight:800}
+.chart-val{white-space:nowrap;font-variant-numeric:tabular-nums}
+.articles .tool-card h3{font-size:16px}
+@media (max-width:600px){.chart-row{grid-template-columns:8.5em 1fr auto;font-size:12px}}

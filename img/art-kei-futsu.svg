@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="軽自動車と普通車を比べるイラスト">
+  <rect width="320" height="180" fill="#eef8f4"/>
+  <rect y="140" width="320" height="40" fill="#d6eee4"/>
+  <!-- 軽自動車 -->
+  <path d="M30 120 L44 92 Q48 86 56 86 L104 86 Q112 86 116 94 L124 112 Q132 114 132 122 L132 132 Q132 138 126 138 L36 138 Q30 138 30 132 Z" fill="#ffcf4a"/>
+  <rect x="58" y="92" width="22" height="18" rx="3" fill="#fff" opacity=".9"/><rect x="84" y="92" width="24" height="18" rx="3" fill="#fff" opacity=".9"/>
+  <rect x="62" y="124" width="26" height="9" rx="2" fill="#fff8d6" stroke="#c9a200"/>
+  <circle cx="54" cy="138" r="11" fill="#1d2430"/><circle cx="54" cy="138" r="4" fill="#c9ced8"/>
+  <circle cx="110" cy="138" r="11" fill="#1d2430"/><circle cx="110" cy="138" r="4" fill="#c9ced8"/>
+  <!-- 普通車 -->
+  <path d="M176 116 L194 84 Q199 76 209 76 L262 76 Q272 76 278 84 L296 108 Q306 111 306 120 L306 132 Q306 138 300 138 L182 138 Q176 138 176 132 Z" fill="#4a90e2"/>
+  <rect x="204" y="84" width="28" height="20" rx="3" fill="#fff" opacity=".9"/><rect x="236" y="84" width="34" height="20" rx="3" fill="#fff" opacity=".9"/>
+  <rect x="222" y="122" width="28" height="9" rx="2" fill="#fff" stroke="#8a95a8"/>
+  <circle cx="206" cy="138" r="13" fill="#1d2430"/><circle cx="206" cy="138" r="5" fill="#c9ced8"/>
+  <circle cx="278" cy="138" r="13" fill="#1d2430"/><circle cx="278" cy="138" r="5" fill="#c9ced8"/>
+  <!-- VS と お金 -->
+  <circle cx="152" cy="60" r="20" fill="#fff" stroke="#0b8a6a" stroke-width="3"/>
+  <text x="152" y="67" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="17" font-weight="800" fill="#0b8a6a">VS</text>
+  <circle cx="80" cy="44" r="15" fill="#ffd76a"/><text x="80" y="50" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" font-weight="800" fill="#b97f00">¥</text>
+  <circle cx="236" cy="34" r="15" fill="#ffd76a"/><text x="236" y="40" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" font-weight="800" fill="#b97f00">¥</text>
+  <circle cx="262" cy="46" r="15" fill="#ffd76a"/><text x="262" y="52" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" font-weight="800" fill="#b97f00">¥</text>
+</svg>
