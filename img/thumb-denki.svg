@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="電球のイラスト">
+  <rect width="320" height="180" fill="#fff6e0"/>
+  <circle cx="160" cy="78" r="44" fill="#ffd76a"/>
+  <path d="M146 112 h28 v22 a6 6 0 0 1 -6 6 h-16 a6 6 0 0 1 -6 -6z" fill="#9aa3b2"/>
+  <rect x="146" y="120" width="28" height="4" fill="#7b8494"/>
+  <path d="M164 50 l-14 32 h14 l-6 26 18 -36 h-14 l8 -22z" fill="#f08c00"/>
+  <g stroke="#ffc845" stroke-width="5" stroke-linecap="round"><path d="M92 78 h-16"/><path d="M244 78 h-16"/><path d="M112 36 l-10 -10"/><path d="M208 36 l10 -10"/></g>
+</svg>

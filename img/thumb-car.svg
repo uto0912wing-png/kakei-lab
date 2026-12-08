@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="車とお金のイラスト">
+  <rect width="320" height="180" fill="#fdf1e7"/>
+  <rect x="0" y="138" width="320" height="42" fill="#f3dcc8"/>
+  <rect x="20" y="154" width="40" height="5" rx="2.5" fill="#fff"/><rect x="100" y="154" width="40" height="5" rx="2.5" fill="#fff"/><rect x="180" y="154" width="40" height="5" rx="2.5" fill="#fff"/><rect x="260" y="154" width="40" height="5" rx="2.5" fill="#fff"/>
+  <path d="M78 112 L98 78 Q103 70 113 70 L183 70 Q193 70 199 78 L222 104 L246 110 Q256 113 256 123 L256 132 Q256 138 250 138 L70 138 Q64 138 64 132 L64 122 Q64 113 78 112 Z" fill="#e8734a"/>
+  <path d="M108 80 L118 80 L118 106 L92 106 Z" fill="#fff" opacity=".9"/>
+  <path d="M126 80 L162 80 L162 106 L126 106 Z" fill="#fff" opacity=".9"/>
+  <path d="M170 80 L186 80 Q191 80 195 85 L211 106 L170 106 Z" fill="#fff" opacity=".9"/>
+  <rect x="236" y="116" width="14" height="7" rx="3" fill="#ffe08a"/>
+  <circle cx="106" cy="138" r="17" fill="#1d2430"/><circle cx="106" cy="138" r="7" fill="#c9ced8"/>
+  <circle cx="216" cy="138" r="17" fill="#1d2430"/><circle cx="216" cy="138" r="7" fill="#c9ced8"/>
+  <circle cx="262" cy="46" r="22" fill="#ffd76a"/><text x="262" y="53" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="18" font-weight="800" fill="#b97f00">¥</text>
+  <circle cx="226" cy="30" r="12" fill="#ffe7a3"/>
+  <rect x="34" y="34" width="58" height="22" rx="11" fill="#fff"/><text x="63" y="50" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="13" font-weight="800" fill="#e8734a">年いくら?</text>
+</svg>
