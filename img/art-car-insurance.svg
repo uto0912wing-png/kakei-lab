@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="車を守る盾と保険証券のイラスト">
+  <rect width="320" height="180" fill="#eef6f1"/>
+  <!-- 保険証券 -->
+  <g transform="rotate(-5 96 92)">
+    <rect x="40" y="26" width="112" height="132" rx="8" fill="#fff" stroke="#d6e2da" stroke-width="2"/>
+    <rect x="40" y="26" width="112" height="24" rx="8" fill="#0b8a6a"/><rect x="40" y="42" width="112" height="8" fill="#0b8a6a"/>
+    <text x="96" y="43" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="12" font-weight="800" fill="#fff">保険証券</text>
+    <text x="56" y="76" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" fill="#5b6675">等級</text>
+    <rect x="92" y="62" width="44" height="20" rx="5" fill="#fff4cc"/>
+    <text x="114" y="77" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" font-weight="800" fill="#b97f00">20</text>
+    <rect x="56" y="94" width="80" height="6" rx="3" fill="#e4e9ef"/>
+    <rect x="56" y="108" width="64" height="6" rx="3" fill="#e4e9ef"/>
+    <rect x="56" y="122" width="74" height="6" rx="3" fill="#e4e9ef"/>
+  </g>
+  <!-- 盾 -->
+  <path d="M232 22 L284 40 L284 84 Q284 126 232 150 Q180 126 180 84 L180 40 Z" fill="#4a90e2"/>
+  <path d="M232 34 L274 48 L274 84 Q274 118 232 138 Q190 118 190 84 L190 48 Z" fill="#fff" opacity=".18"/>
+  <!-- 盾の中の車 -->
+  <path d="M202 98 L210 84 Q212 80 217 80 L247 80 Q252 80 255 84 L263 95 Q270 96 270 102 L270 108 Q270 112 266 112 L204 112 Q200 112 200 108 L200 102 Z" fill="#fff"/>
+  <circle cx="216" cy="112" r="7" fill="#1d2430"/><circle cx="254" cy="112" r="7" fill="#1d2430"/>
+  <!-- 上向き矢印（値上がり） -->
+  <path d="M168 150 L168 116" stroke="#e8734a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M158 126 L168 114 L178 126" fill="none" stroke="#e8734a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="196" y="168" font-family="-apple-system,sans-serif" font-size="13" font-weight="800" fill="#e8734a">2027〜</text>
+</svg>
