@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="年数がたった車とカレンダーと上がる税金のイラスト">
+  <rect width="320" height="180" fill="#fbf3ec"/>
+  <!-- 古い車 -->
+  <path d="M28 120 L42 94 Q46 88 54 88 L104 88 Q112 88 118 94 L136 114 Q148 116 148 126 L148 134 Q148 140 142 140 L34 140 Q28 140 28 134 Z" fill="#8a9bb0"/>
+  <rect x="52" y="94" width="24" height="16" rx="3" fill="#fff" opacity=".85"/><rect x="80" y="94" width="30" height="16" rx="3" fill="#fff" opacity=".85"/>
+  <circle cx="54" cy="140" r="11" fill="#1d2430"/><circle cx="54" cy="140" r="4" fill="#c9ced8"/>
+  <circle cx="120" cy="140" r="11" fill="#1d2430"/><circle cx="120" cy="140" r="4" fill="#c9ced8"/>
+  <path d="M30 104 q-8 -4 -14 2" fill="none" stroke="#b9c3cf" stroke-width="3" stroke-linecap="round"/>
+  <!-- カレンダー 13年 -->
+  <rect x="58" y="22" width="62" height="54" rx="8" fill="#fff" stroke="#e6d8c8" stroke-width="2"/>
+  <rect x="58" y="22" width="62" height="16" rx="8" fill="#e8734a"/><rect x="58" y="31" width="62" height="7" fill="#e8734a"/>
+  <text x="89" y="68" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="22" font-weight="800" fill="#1d2430">13年</text>
+  <!-- 税額カード -->
+  <rect x="176" y="34" width="120" height="112" rx="10" fill="#fff" stroke="#e6d8c8" stroke-width="2"/>
+  <text x="236" y="58" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="12" font-weight="800" fill="#5b6675">自動車税</text>
+  <rect x="192" y="70" width="40" height="56" rx="4" fill="#c9ced8"/>
+  <rect x="244" y="58" width="40" height="68" rx="4" fill="#e8734a"/>
+  <path d="M212 64 L262 48" stroke="#e8734a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M252 44 L264 47 L258 58" fill="none" stroke="#e8734a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="264" y="140" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="12" font-weight="800" fill="#e8734a">+15%</text>
+</svg>
