@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>格安SIM乗り換えシミュレーター｜今のスマホ代から年いくら浮く？｜家計ラボ</title>
+<meta name="description" content="今のスマホ代と毎月のデータ量を入れると、ahamo・楽天モバイル・UQ mobile・mineo・povoの料金と、乗り換えで1年にいくら安くなるかを計算します。">
+<meta property="og:title" content="格安SIM乗り換えシミュレーター｜今のスマホ代から年いくら浮く？｜家計ラボ">
+<meta property="og:description" content="今のスマホ代と毎月のデータ量を入れると、ahamo・楽天モバイル・UQ mobile・mineo・povoの料金と、乗り換えで1年にいくら安くなるかを計算します。">
+<meta property="og:type" content="website">
+<meta name="google-site-verification" content="FYPwxPTOLdDxGznXh_Zl3uRpkD1ckrLO6cdUD5OjNmI">
+<link rel="canonical" href="https://uto0912wing-png.github.io/kakei-lab/sim.html">
+<meta property="og:url" content="https://uto0912wing-png.github.io/kakei-lab/sim.html">
+<meta property="og:image" content="https://uto0912wing-png.github.io/kakei-lab/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"格安SIM乗り換えシミュレーター","url":"https://uto0912wing-png.github.io/kakei-lab/sim.html","description":"今のスマホ代と毎月のデータ量を入れると、ahamo・楽天モバイル・UQ mobile・mineo・povoの料金と、乗り換えで1年にいくら安くなるかを計算します。","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"isPartOf":{"@type":"WebSite","name":"家計ラボ","url":"https://uto0912wing-png.github.io/kakei-lab/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pr">本サイトはアフィリエイト広告（プロモーション）を含みます</div>
+<header><div class="in"><a class="logo" href="index.html">家計<span>ラボ</span></a><nav><a href="index.html">ツール一覧</a><a href="about.html">運営者</a></nav></div></header>
+<main>
+<section class="hero small">
+<div class="hero-text">
+<p class="meta">スマホ代 ・ 料金の最終確認 2026-12-08</p>
+<h1>格安SIM乗り換えシミュレーター<br><em>今のスマホ代から年いくら浮く？</em></h1>
+<p class="lead">今の月額と、毎月使うデータ量を入れるだけ。5社の料金と、乗り換えで1年にいくら安くなるかを計算します。</p>
+</div>
+<img class="hero-img" src="img/thumb-sim.svg" alt="スマホのイラスト" width="320" height="180">
+</section>
+
+<section class="box tool">
+<h2 class="tool-h">1. 今のスマホ代とデータ量</h2>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6b7a90"/><rect x="13" y="6" width="14" height="28" rx="3" fill="#fff"/><rect x="16" y="10" width="8" height="16" rx="1" fill="#6b7a90"/><circle cx="20" cy="30" r="1.6" fill="#6b7a90"/></svg>今のスマホ代</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="500" id="sim-now" value="7500">円/月</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#3b82f6"/><path d="M9 17a16 16 0 0 1 22 0M13 21a10 10 0 0 1 14 0M17 25a4.5 4.5 0 0 1 6 0" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round"/><circle cx="20" cy="29.5" r="2.2" fill="#fff"/></svg>毎月使うデータ量</span><span class="yen"><input type="number" inputmode="numeric" min="1" step="1" id="sim-gb" value="20">GB</span></label>
+<p class="note">スマホ代は1回線分で、端末代を除いた金額。データ量は、スマホの「設定」や今の携帯会社のアプリで確認できます。</p>
+<h2 class="tool-h">2. 電話はどのくらい使う？</h2>
+<label class="chk"><input type="radio" name="sim-call" value="none" checked> ほとんど電話しない（LINE通話などが中心）</label>
+<label class="chk"><input type="radio" name="sim-call" value="short"> 5分以内の短い電話をよくする</label>
+<label class="chk"><input type="radio" name="sim-call" value="long"> 長い電話もよくする（かけ放題がほしい）</label>
+</section>
+
+<h2 id="res-h">結果：月額が安い順</h2>
+<div id="sim-summary" class="summary"></div>
+<div id="sim-result"></div>
+<p class="note">料金は税込・割引前の通常料金です。端末代、通話料（無料分を超えた分）、ユニバーサルサービス料、事務手数料、キャンペーンや家族割などの割引は計算に入れていません。目安としてご利用ください。</p>
+<p class="related">くわしく：<a href="sim-save.html">格安SIMに乗り換えると年間いくら浮く？データ量別に5社の月額を比べる</a></p>
+
+
+<h2>計算に使った料金と出典</h2>
+<p>料金は各社の公式サイトで確かめた内容です。申し込む前に、必ず公式サイトで最新の情報を確認してください。</p>
+<ul class="src">
+<li>ahamo：<a href="https://ahamo.com/plan/" target="_blank" rel="noopener">公式</a> <a href="https://faq.ahamo.com/faq/show/2?category_id=10&amp;site_domain=default" target="_blank" rel="noopener">公式</a>（2026-12-08 確認）</li>
+<li>楽天モバイル：<a href="https://network.mobile.rakuten.co.jp/fee/saikyo-plan/" target="_blank" rel="noopener">公式</a>（2026-12-08 確認）</li>
+<li>UQ mobile（コミコミプランバリュー）：<a href="https://www.uqwimax.jp/mobile/plan/komikomi-pv/" target="_blank" rel="noopener">公式</a>（2026-12-08 確認）</li>
+<li>mineo（マイピタ）：<a href="https://mineo.jp/price/mypita/" target="_blank" rel="noopener">公式</a>（2026-12-08 確認）</li>
+<li>povo2.0：<a href="https://povo.jp/topping-list/detail/3G_30d/" target="_blank" rel="noopener">公式</a> <a href="https://povo.jp/topping-list/detail/30G_30d/" target="_blank" rel="noopener">公式</a>（2026-12-08 確認）</li>
+</ul>
+<h3>今回は比べていない会社</h3>
+<p class="note">公式の料金を確かめられたら追加します。</p>
+<ul class="src">
+<li>LINEMO：公式ページを読めず、2026-09-01の内容変更の影響を確認できていない</li>
+<li>ワイモバイル：公式ページを読めていない</li>
+<li>IIJmio：2GB 850円・55GB 3,900円以外の段階の料金を公式で確認できていない</li>
+</ul>
+<script src="sim-data.js"></script>
+<script src="sim.js"></script>
+
+</main>
+<footer><div class="in"><a href="about.html">運営者情報・広告について</a><a href="privacy.html">プライバシーポリシー</a><p>© 家計ラボ</p></div></footer>
+</body>
+</html>

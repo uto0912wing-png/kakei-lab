@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>車の維持費シミュレーター｜車を持つと年間いくらかかる？｜家計ラボ</title>
+<meta name="description" content="軽自動車か普通車か、排気量、走る距離などを入れると、自動車税・重量税・自賠責・ガソリン代・保険などを合わせた車の維持費が1年でいくらかを計算します。">
+<meta property="og:title" content="車の維持費シミュレーター｜車を持つと年間いくらかかる？｜家計ラボ">
+<meta property="og:description" content="軽自動車か普通車か、排気量、走る距離などを入れると、自動車税・重量税・自賠責・ガソリン代・保険などを合わせた車の維持費が1年でいくらかを計算します。">
+<meta property="og:type" content="website">
+<meta name="google-site-verification" content="FYPwxPTOLdDxGznXh_Zl3uRpkD1ckrLO6cdUD5OjNmI">
+<link rel="canonical" href="https://uto0912wing-png.github.io/kakei-lab/car.html">
+<meta property="og:url" content="https://uto0912wing-png.github.io/kakei-lab/car.html">
+<meta property="og:image" content="https://uto0912wing-png.github.io/kakei-lab/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"車の維持費シミュレーター","url":"https://uto0912wing-png.github.io/kakei-lab/car.html","description":"軽自動車か普通車か、排気量、走る距離などを入れると、自動車税・重量税・自賠責・ガソリン代・保険などを合わせた車の維持費が1年でいくらかを計算します。","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"isPartOf":{"@type":"WebSite","name":"家計ラボ","url":"https://uto0912wing-png.github.io/kakei-lab/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pr">本サイトはアフィリエイト広告（プロモーション）を含みます</div>
+<header><div class="in"><a class="logo" href="index.html">家計<span>ラボ</span></a><nav><a href="index.html">ツール一覧</a><a href="about.html">運営者</a></nav></div></header>
+<main>
+<section class="hero small">
+<div class="hero-text">
+<p class="meta">車の維持費 ・ 税金と自賠責の最終確認 2026-12-08</p>
+<h1>車の維持費シミュレーター<br><em>車を持つと年間いくらかかる？</em></h1>
+<p class="lead">税金や自賠責は、法律で決まった公式の金額で計算。ガソリン代や保険は、あなたの金額を入れて1年分をまとめます。</p>
+</div>
+<img class="hero-img" src="img/thumb-car.svg" alt="車とお金のイラスト" width="320" height="180">
+</section>
+
+<section class="box tool">
+<h2 class="tool-h">1. どんな車？</h2>
+<label class="chk"><input type="radio" name="car-type" value="futsu" checked> 普通車（白・緑のナンバー）</label>
+<label class="chk"><input type="radio" name="car-type" value="kei"> 軽自動車（黄色・黒のナンバー）</label>
+<label class="row only-futsu"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e8734a"/><path d="M9 23l3-7q1-2 3-2h10q2 0 3 2l3 7v6H9z" fill="#fff"/><circle cx="14" cy="29" r="2.6" fill="#e8734a" stroke="#fff" stroke-width="1.6"/><circle cx="26" cy="29" r="2.6" fill="#e8734a" stroke="#fff" stroke-width="1.6"/></svg>排気量</span><select id="car-cc"><option value="1.0">1L以下（電気自動車も同じ）</option><option value="1.5" selected>1L超〜1.5L以下</option><option value="2.0">1.5L超〜2L以下</option><option value="2.5">2L超〜2.5L以下</option><option value="3.0">2.5L超〜3L以下</option><option value="3.5">3L超〜3.5L以下</option></select></label>
+<label class="row only-futsu"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e8734a"/><path d="M9 23l3-7q1-2 3-2h10q2 0 3 2l3 7v6H9z" fill="#fff"/><circle cx="14" cy="29" r="2.6" fill="#e8734a" stroke="#fff" stroke-width="1.6"/><circle cx="26" cy="29" r="2.6" fill="#e8734a" stroke="#fff" stroke-width="1.6"/></svg>車両重量</span><select id="car-ton"><option value="1.0">1t以下</option><option value="1.5" selected>1t超〜1.5t以下</option><option value="2.0">1.5t超〜2t以下</option><option value="2.5">2t超〜2.5t以下</option></select></label>
+<p class="note only-futsu">排気量と車両重量は、車検証に書いてあります。</p>
+<label class="chk"><input type="radio" name="car-reg" value="new" checked> <span id="reg-new"></span></label>
+<label class="chk"><input type="radio" name="car-reg" value="old"> <span id="reg-old"></span></label>
+<h2 class="tool-h">2. あなたの使い方と金額</h2>
+<p class="note">最初に入っている数字は計算の例です。あなたの金額に変えてください。</p>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#f5a524"/><path d="M15 8L9 32M25 8l6 24" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M20 10v4M20 18v4M20 26v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>1年に走る距離</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="1000" id="car-km" value="6000">km</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e5484d"/><rect x="10" y="9" width="14" height="23" rx="2" fill="#fff"/><rect x="13" y="12" width="8" height="6" fill="#e5484d"/><path d="M24 16h3q2 0 2 2v9q0 2 2 2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>燃費</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="1" id="car-eff" value="15">km/L</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e5484d"/><rect x="10" y="9" width="14" height="23" rx="2" fill="#fff"/><rect x="13" y="12" width="8" height="6" fill="#e5484d"/><path d="M24 16h3q2 0 2 2v9q0 2 2 2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>ガソリン1Lの値段</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="1" id="car-gas" value="160">円</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#3b82f6"/><path d="M15 31V10h7a6 6 0 0 1 0 12h-7" stroke="#fff" stroke-width="3.4" fill="none" stroke-linejoin="round"/></svg>駐車場代</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="1000" id="car-park" value="8000">円/月</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#16a37f"/><path d="M20 8l10 4v8q0 8-10 12Q10 28 10 20v-8z" fill="#fff"/><path d="M15 20l4 4 6-7" stroke="#16a37f" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>任意保険</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="5000" id="car-ins" value="60000">円/年</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6b7a90"/><path d="M27 9a6 6 0 0 0-7 8L10 27a2.5 2.5 0 0 0 3.5 3.5L23.5 20a6 6 0 0 0 8-7l-4 4-3-1-1-3z" fill="#fff"/></svg>車検の整備・手数料</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="5000" id="car-shaken" value="50000">円/2年</span></label>
+<label class="row"><span class="cat"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6b7a90"/><path d="M27 9a6 6 0 0 0-7 8L10 27a2.5 2.5 0 0 0 3.5 3.5L23.5 20a6 6 0 0 0 8-7l-4 4-3-1-1-3z" fill="#fff"/></svg>オイル・タイヤなど</span><span class="yen"><input type="number" inputmode="numeric" min="0" step="5000" id="car-mnt" value="30000">円/年</span></label>
+<p class="note">車検の整備・手数料には、税金と自賠責を含めないでください（下で公式の金額を足します）。</p>
+</section>
+
+<h2 id="res-h">結果：1年でかかるお金</h2>
+<div id="car-summary" class="summary"></div>
+<div id="car-result"></div>
+<div id="car-compare" class="box point"></div>
+<p class="related">くわしく：<a href="kei-futsu.html">軽自動車と普通車、維持費は年間いくら違う？</a> ／ <a href="car-tax.html">自動車税はいくら？排気量別の一覧</a> ／ <a href="car-sell.html">車を売るときの流れと必要な書類</a> ／ <a href="car-insurance.html">自動車保険を見直すときに見るところ</a> ／ <a href="shaken-cost.html">車検の法定費用はいくら？</a> ／ <a href="old-car-tax.html">13年を超えた車の税金</a></p>
+<h2>見直しやすいところ</h2>
+<ul id="car-tips" class="tips"></ul>
+
+<p class="note">税金・重量税・自賠責は自家用の乗用車の金額です。エコカー減税、グリーン化特例、13年を超えた車の割り増し、離島・沖縄県の自賠責、車の購入代金・ローン・高速代は計算に入れていません。目安としてご利用ください。</p>
+
+
+<h2>計算に使った金額と出典</h2>
+<p>法律で決まった金額は、都道府県・国土交通省・損害保険料率算出機構の公式資料の値です（2026-12-08 時点）。</p>
+<ul class="src">
+<li><strong>自動車税（年額）</strong>：4月1日時点の持ち主にかかる。2026年4月1日から名称が「自動車税種別割」から「自動車税」に変更。初回新規登録から13年を超えたガソリン車などは約15%高くなる（この計算には入れていない）。 <a href="https://www.pref.kanagawa.jp/documents/6623/r8mycar.pdf" target="_blank" rel="noopener">公式資料</a></li>
+<li><strong>軽自動車税（年額）</strong>：自家用の乗用。初めての検査から13年を超えた軽自動車は約20%高くなる（この計算には入れていない）。 <a href="https://www.pref.kanagawa.jp/documents/6623/r8mycar.pdf" target="_blank" rel="noopener">公式資料</a></li>
+<li><strong>自動車重量税（車検2年分）</strong>：普通車は車両重量0.5tごとに2年で8,200円。軽自動車の6,600円は国土交通省の税額表（エコカー減税の対象外・軽減なしの額）の値。エコカー減税の免税・軽減や、13年・18年を超えた車の割り増しは計算に入れていない。 <a href="https://www.pref.kanagawa.jp/documents/6623/r8mycar.pdf" target="_blank" rel="noopener">公式資料</a> <a href="https://www.mlit.go.jp/jidosha/content/001999427.pdf" target="_blank" rel="noopener">公式資料</a></li>
+<li><strong>自賠責保険（車検2年分・24か月契約）</strong>：2026年11月1日以降に始まる契約の基準料率。離島と沖縄県を除く地域。 <a href="https://www.giroj.or.jp/ratemaking/cali/pdf/202604_announcement.pdf" target="_blank" rel="noopener">公式資料</a> <a href="https://www.giroj.or.jp/ratemaking/cali/pdf/202604_table.pdf" target="_blank" rel="noopener">公式資料</a></li>
+</ul>
+<script src="car-data.js"></script>
+<script src="car.js"></script>
+
+</main>
+<footer><div class="in"><a href="about.html">運営者情報・広告について</a><a href="privacy.html">プライバシーポリシー</a><p>© 家計ラボ</p></div></footer>
+</body>
+</html>
