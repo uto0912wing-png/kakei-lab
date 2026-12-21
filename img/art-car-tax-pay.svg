@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="自動車税の納税通知書とカレンダー、スマホ決済のイラスト">
+  <rect width="320" height="180" fill="#eef6f1"/>
+  <!-- 通知書 -->
+  <rect x="24" y="30" width="104" height="124" rx="8" fill="#fff" stroke="#cfe3d7" stroke-width="2"/>
+  <rect x="24" y="30" width="104" height="26" rx="8" fill="#0b8a6a"/>
+  <text x="76" y="48" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" font-weight="800" fill="#fff">納税通知書</text>
+  <rect x="36" y="68" width="80" height="8" rx="4" fill="#dfe7e2"/>
+  <rect x="36" y="84" width="60" height="8" rx="4" fill="#dfe7e2"/>
+  <text x="76" y="118" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="15" font-weight="800" fill="#1d2430">¥30,500</text>
+  <rect x="44" y="128" width="64" height="16" rx="2" fill="#1d2430" opacity=".85"/>
+  <!-- カレンダー -->
+  <rect x="146" y="44" width="70" height="78" rx="8" fill="#fff" stroke="#cfe3d7" stroke-width="2"/>
+  <rect x="146" y="44" width="70" height="22" rx="8" fill="#e8734a"/>
+  <text x="181" y="60" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" font-weight="800" fill="#fff">6月</text>
+  <text x="181" y="104" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="30" font-weight="800" fill="#1d2430">1</text>
+  <!-- スマホ -->
+  <rect x="236" y="34" width="62" height="112" rx="10" fill="#1d2430"/>
+  <rect x="242" y="44" width="50" height="88" rx="4" fill="#fff"/>
+  <rect x="252" y="58" width="30" height="30" fill="#1d2430"/>
+  <rect x="257" y="63" width="8" height="8" fill="#fff"/><rect x="269" y="63" width="8" height="8" fill="#fff"/><rect x="257" y="75" width="8" height="8" fill="#fff"/>
+  <rect x="250" y="100" width="34" height="14" rx="7" fill="#0b8a6a"/>
+  <text x="267" y="110" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" font-weight="800" fill="#fff">支払う</text>
+</svg>
