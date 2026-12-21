@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="電球とブレーカー、電気代の明細のイラスト">
+  <rect width="320" height="180" fill="#fdf6e3"/>
+  <!-- 電球 -->
+  <circle cx="74" cy="72" r="34" fill="#ffd34d"/>
+  <circle cx="74" cy="72" r="46" fill="#ffd34d" opacity=".25"/>
+  <rect x="60" y="104" width="28" height="10" rx="3" fill="#b9c3cf"/>
+  <rect x="62" y="116" width="24" height="8" rx="3" fill="#9aa6b5"/>
+  <path d="M66 82 L74 64 L82 82" stroke="#e8734a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ブレーカー -->
+  <rect x="122" y="40" width="56" height="86" rx="8" fill="#fff" stroke="#e6dcc0" stroke-width="2"/>
+  <rect x="134" y="54" width="32" height="18" rx="4" fill="#0b8a6a"/>
+  <text x="150" y="67" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" font-weight="800" fill="#fff">30A</text>
+  <rect x="144" y="84" width="12" height="28" rx="3" fill="#1d2430"/>
+  <rect x="144" y="84" width="12" height="12" rx="3" fill="#e8734a"/>
+  <!-- 明細 -->
+  <rect x="198" y="26" width="100" height="128" rx="10" fill="#fff" stroke="#e6dcc0" stroke-width="2"/>
+  <text x="248" y="48" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="12" font-weight="800" fill="#1d2430">電気代</text>
+  <rect x="210" y="60" width="76" height="20" rx="5" fill="#0b8a6a"/>
+  <text x="248" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="800" fill="#fff">基本料金</text>
+  <rect x="210" y="86" width="76" height="20" rx="5" fill="#0b8a6a" opacity=".75"/>
+  <text x="248" y="100" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="800" fill="#fff">電力量料金</text>
+  <rect x="210" y="112" width="76" height="20" rx="5" fill="#f1e6c8"/>
+  <text x="248" y="126" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="800" fill="#5b6675">賦課金など</text>
+</svg>
